@@ -1,7 +1,5 @@
 # PlutoIW5 Scripts
 
-> **Archived:** This repository is no longer maintained and is preserved for historical reference.
-
 [Plutonium](https://plutonium.pw) IW5 (MW3) scripts.
 
 ## Contents
